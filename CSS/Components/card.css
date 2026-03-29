@@ -1,0 +1,44 @@
+/* Grille de cards */
+.cards {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card individuelle */
+.card {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 15px;
+  background-color: #f9f9f9;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-content {
+  padding-left: 20px;
+  text-align: left;
+}
+
+.card-content h3 {
+  margin-bottom: 10px;
+  color: #FF6B35;
+}
+
+.card-content p {
+  color: #555555;
+  font-size: 16px;
+  line-height: 1.5;
+}
